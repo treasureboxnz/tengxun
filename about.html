@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About — Oak & Linen</title>
+  <meta name="description" content="Learn about Oak & Linen: our materials, craft, and commitment to long-lasting design." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="Oak & Linen home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Oak & Linen</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Home</a>
+        <a class="nav-link is-active" href="./about.html">About</a>
+        <a class="nav-link" href="./index.html#collections">Collections</a>
+        <a class="nav-link" href="./index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h1>Built for real homes.</h1>
+        <p>We design furniture that feels quiet, solid, and honest—pieces you won’t want to replace.</p>
+      </div>
+
+      <div class="about-grid">
+        <section class="panel">
+          <h2>Our promise</h2>
+          <p class="muted">Comfort you can feel. Construction you can trust.</p>
+          <p>
+            Oak & Linen is a small studio focused on modern essentials: sofas that invite you in, tables that hold up to daily life,
+            and storage that ages beautifully.
+          </p>
+          <ul class="check">
+            <li>Solid wood frames and proven joinery</li>
+            <li>Replaceable upholstery and swatches on request</li>
+            <li>Clear care guidance and long-term support</li>
+          </ul>
+        </section>
+
+        <section class="panel">
+          <h2>Materials</h2>
+          <p>
+            We favor durable species like oak, ash, and walnut with low-VOC finishes. Fabrics are chosen for hand-feel and real-world
+            performance.
+          </p>
+          <div class="chips">
+            <span class="chip">Solid oak</span>
+            <span class="chip">Walnut veneer (select pieces)</span>
+            <span class="chip">Linen blends</span>
+            <span class="chip">Performance weave</span>
+            <span class="chip">Low-VOC finish</span>
+          </div>
+          <p class="hint">Ask for swatches and finish samples anytime.</p>
+        </section>
+
+        <section class="panel">
+          <h2>How we build</h2>
+          <p>
+            Our pieces are designed to be serviced, not discarded. That means standard hardware, accessible upholstery, and
+            replaceable parts where it matters.
+          </p>
+          <ol class="steps">
+            <li><strong>Design:</strong> prototypes tested for ergonomics and stability</li>
+            <li><strong>Craft:</strong> kiln-dried wood, reinforced stress points</li>
+            <li><strong>Finish:</strong> hand-sanded surfaces, durable protective coats</li>
+            <li><strong>Deliver:</strong> white-glove setup with packaging removal</li>
+          </ol>
+        </section>
+
+        <section class="panel">
+          <h2>Visit / contact</h2>
+          <p class="muted">We’re happy to help with measurements, layout, and fabric selection.</p>
+          <div class="contact-mini">
+            <div>
+              <h3>Showroom</h3>
+              <p>88 Studio Lane<br/>Auckland, NZ</p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p><a class="link" href="mailto:hello@oakandlinen.example">hello@oakandlinen.example</a></p>
+            </div>
+            <div>
+              <h3>Phone</h3>
+              <p><a class="link" href="tel:+64000000000">+64 00 000 0000</a></p>
+            </div>
+          </div>
+          <div class="cta" style="margin-top:16px">
+            <div>
+              <h3>Want a fast recommendation?</h3>
+              <p class="muted">Reply with your room size + a reference photo.</p>
+            </div>
+            <a class="btn" href="./index.html#contact">Request help</a>
+          </div>
+        </section>
+      </div>
+
+      <footer class="footer" style="margin-top:28px">
+        <div class="footer-inner">
+          <p>© <span id="year"></span> Oak & Linen.</p>
+          <p><a class="link" href="./index.html">Home</a> · <a class="link" href="./index.html#contact">Contact</a></p>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
